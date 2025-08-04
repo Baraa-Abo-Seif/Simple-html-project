@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+	<html>
+		<head>
+			<title>SignUp</title>
+			<meta charset = "utf-8">
+				<style>
+				
+					p
+					{
+						font-weight:bolder;
+						font-style: oblique;
+						font-size:25px;	
+						text-align:center;
+						color:white;
+						text-shadow: 3px 3px black;
+						
+					}
+					
+					
+					body
+					{
+						
+						background-size: 100% 100%;
+						background-image:url(tablebackground.gif);
+						background-attachment: fixed;
+						background-color:lightgrey;
+						background-repeat:no-repeat;
+						background-position: center;
+					}
+					
+					div
+					{
+						
+						border-radius:50px;
+						border:dashed orange thick;
+						margin-left:35%;
+						margin-right:35%;
+						padding-top:4%;
+						padding-bottom:4%;
+						
+					}
+					
+					a
+					{
+						color:yellow;
+					}
+					a:hover
+					{
+						color:orange;
+					}
+						
+					.line
+					{
+						color:orange
+					}
+					
+					.images
+					{
+						
+						border:solid orange;
+						border-radius:25px;
+						width:900px;
+					}
+					
+					
+					.Menu
+					{
+					
+						text-decoration:none;
+					}
+					.menu
+					{
+						text-decoration:none;
+						font-size:30px;
+						border:dashed orange thick;
+						border-radius:100px;
+						margin-left:16%;
+						margin-right:16%;
+						padding-top:15px;
+						padding-bottom:15px;
+						margin-top:-80px;
+						
+					}
+					
+					.logo
+					{
+						border:orange dashed thick;
+						border-radius:50px;
+						width:120px;
+						margin-left:3%;
+					}
+					
+					label
+					{
+						font-weight:bolder;
+						font-style: oblique;
+						font-size:25px;	
+						text-align:center;
+						color:yellow;
+						text-shadow: 3px 3px black;
+					}
+					
+					
+					input
+					{
+						width:200px;
+						padding:10px;
+						margin:10px;
+						border:solid orange;
+						border-radius: 25px;
+					}
+					
+					.gender
+					{
+						width:20px;
+					}
+					
+					select
+					{
+						border:solid orange;
+						border-radius: 25px;
+					}
+					.choice
+					{
+						font-style:normal;
+						color:yellow;
+					}
+					
+					
+	
+			</style>
+		</head>
+
+		<body>
+			
+				<header>
+					<a href = "Home.html"><img class = "logo"  src = "logo.gif"></a>
+					<p class = "menu" style = "color:orange;"><a class = "Menu"  href = "#">Augmented Reality</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">Virtual Reality</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">Experiences</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">News</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu" href = "Login.html">Login</a></p>
+				</header>
+				
+				<div>
+				<center class = "SignUpForm">
+					<form method="post" action = "Login.html">
+
+						 <label>First name: </label> <input type="text">
+						 <br><br><br>
+
+						 <label>Last name: </label><input type="text">
+						 <br><br><br>
+
+						 <label>Email: </label><input type="text" placeholder="name@example.com">
+						 <br><br><br>
+
+						 <label>Phone number: </label><input type="text" placeholder="+962 7*********">
+						 <br><br><br>
+
+
+						 <label>Password: </label><input type="password" name="namePassword">
+						 <br><br><br>
+						 
+						 <label>Confirm Password: </label><input type="password" name="namePassword" placeholder="Same Password">
+						 <br><br><br>
+
+						<label>Day: </label>
+						<select>
+							<option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option><option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option><option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option><option>31</option>
+						</select>
+
+						 <label>Month: </label>
+						 <select>
+							<option>january</option><option>february</option><option>march</option><option>april</option><option>may</option><option>june</option><option>july</option><option>august</option><option>september</option><option>october</option><option>november</option>december</option>
+						 </select>
+
+						 <label>Year: </label>
+						 <select>
+							<option>2000</option><option>2001</option><option>2002</option><option>2003</option><option>2004</option><option>2005</option><option>2006</option><option>2007</option><option>2008</<option><option>2009</option><option>2010</option><option>2011</option><option>2012</<option><option>2013</option><option>2014</<option><option>2015</option><option>2016</option><option>2017</option><option>2018</option><option>2019</option><option>2020</option><option>2021</option><option>2022</option>
+						 </select>
+						 <br><br><br>
+
+						 <label>Gender: </label>
+							<label><input class = "gender" type="radio" name="userGender" value="1"><label class = "choice">Male</label>
+							<label><input class = "gender" type="radio" name="userGender" value="2"><label class = "choice">Female</label>
+
+						 <br><br>
+						 <input class = "submit" type="submit" value="create new account">
+					</form>
+				</center>
+			</div>
+		</body>
+	</html>

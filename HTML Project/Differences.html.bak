@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Differences Between Virtual & Augmented Reality</title>
+		<meta charset = "utf-8">
+		<style>
+		p
+		{
+			font-weight:bolder;
+			font-style: oblique;
+			font-size:25px;	
+			text-align:center;
+			color:white;
+			text-shadow: 3px 3px black;
+		}
+		
+		span
+		{
+			color:yellow;
+			font-weight:bold;
+			text-decoration:underline;
+		}	
+		
+		body{
+			background-size: 100% 100%;
+			background-image:url(tablebackground.gif);
+			background-attachment: fixed;
+			background-color:lightgrey;
+			background-repeat:no-repeat;
+			background-position: center;
+		}
+		
+		.elements
+		{
+			border-radius:50px;
+			border:dashed orange thick;
+			margin-left:350px;
+			margin-right:350px;
+			margin-top:200px;
+			padding:50px;
+			
+				
+		}
+		
+		a{
+			color:yellow;
+			text-decoration:underline;
+		}
+		
+		a:hover{
+			color:orange;
+		}
+		
+		h1
+		{
+			color:yellow;
+			text-align:center;
+			text-decoration:underline;
+		}
+		
+		th{
+			color:yellow;
+			text-shadow: 2px 2px black;
+			font-size:30px;
+		}
+		
+		td{
+			font-size:25px;
+			color:white;
+			text-shadow: 2px 2px black;
+		}
+		
+		.images
+		{
+			text-align:center;
+			border:solid orange;
+		}
+		
+		li
+		{
+			font-size: 20px;
+			color:lightblue;
+			text-align:none;
+		}
+		
+		.VRvsAR
+		{
+			background-image:url(hellovr.gif);
+			margin-left:450px;
+			height:250px;
+			width:600px;
+			background-size:600px;
+			border:solid orange;
+			background-position:center;
+			background-repeat:no-repeat;	
+		}
+			
+		.robot
+		{
+			margin-left:450px;
+			height:260px;
+			width:600px;
+			border:solid orange;
+			background-repeat:no-repeat;
+			background-image:url(robotwithglasses.jfif);
+		}
+			
+		table{
+			border:yellow thick;
+			text-align:center;
+			background-size:100% 100%;
+			background-image:url(tablebackground.gif);
+			background-repeat:no-repeat;
+		}
+		
+		.logo
+		{
+			border:orange dashed thick;
+			border-radius:50px;
+			width:200px;
+			margin-left:43%;
+		}
+		</style>
+		
+	</head>	
+	<body>
+	
+	
+		<a href = "Home.html"><img class = "logo" src = "logo.gif"></a>
+			
+		<nav>
+			<header>
+				<p style = "color:orange;"><a id = "HOMEmenu"class = "Menu" href = "Home.html">Home</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a id = "ARmenu" class = "Menu"  href = "#">Augmented Reality</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a id = "VRmenu" class = "Menu"  href = "#">Virtual Reality</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a id = "EXPmenu" class = "Menu"  href = "#">Experiences</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a id = "NEWSmenu" class = "Menu"  href = "#">News</a></p>
+			</header>
+		</nav>
+		
+		<div class = "elements">
+			<h1>Is There a Difference Between Augmented and Virtual Reality?</h1>
+			<p>The most simplistic answer is <span>YES.</span></p>
+			
+			<p>
+			When explaining the ‘WHY,’ we must dive into further detail; together,
+			both forms of technology create an improved and new experience to users.
+			Augmented and Virtual reality is intended to be utilized in conjunction as they take you between real-life and virtual worlds.
+			</p>
+			
+			<p>
+			As technologies continue to surface and advance, not only are artificial realities being improved upon,
+			their <a href = "https://www.gloveonevr.com/real-world-uses-for-virtual-reality/">uses are expanding</a> between industries, games, healthcare advancements, and more.
+			</p>
+			
+			<p>
+			<table border = "1">
+			<tr>
+			<th>Virtual Reality</th><br>
+			<th>Augmented Reality</th><br>
+			</tr>
+			<tr>
+			<p></p>
+				<td>
+					Virtual Reality is a simulation, computer-generated, of an alternate world.<br>
+					The utilization of this technology is often used in 3D films and <a href = "top vr games of 2020.html">video games.</a>
+				</td>
+			<br>
+				<td>
+					Devices utilizing this technology, such as smart glasses, are clear,<br>
+					allowing you to see all that is in front of you vividly.<br>
+					AR is designed to be used without movement as it projects images on top of<br>
+					whatever you are looking at.<br>
+					In the world of gaming, this can be useful.
+				</td>
+			<br>
+			</tr>
+			<p></p>
+			<tr>
+				<td>
+					instead of merely watching the action on a screen, you are virtually put into the 3D world.<br>
+					Rather than viewing it, you feel a part of the scene in front of you.
+				</td>
+			<p></p>
+				<td>
+					One of the most recent smartphone games is the Pokemon Go app.<br>
+					The game is played as your device’s camera tracks your surroundings,<br>
+					while providing an overlay of information on top of it,<br>
+					through the screen for the gamer to see.
+				</td>
+			<p></p>
+			</tr>
+			<p></p>
+			<tr>
+				<td>
+				Computers are used as well as other devices that cause you to use your senses,<br>
+				such as gloves or a headset.<br>
+				The impression is that you are somewhere else.<br>
+				Some of the headset brands used with this artificial simulation<br> are specially designed to cancel all surrounding sounds.
+				</td>
+			<p></p>
+				<td>
+					Moreover, Augmented reality is particularly impactful around<br>
+					the world as it is more readily used during trials,<br>
+					medical procedures, and throughout countless industries.<br>
+					Surgeons are now given data directly as they are performing life-saving procedures.
+				</td>
+			<p></p>
+			</tr>
+			<tr>
+			<p></p>
+				<td>
+					When using Virtual reality, the games or apps you are using allow<br> you to emerge in a completely technology-designed world,<br> regardless of your physical location.<br>
+					So, while you are sitting in a chair starring straight ahead of you,<br> 
+					your virtual headset may be taking you through a maze,<br>
+					down a hill, and up a staircase without you physically leaving your chair.
+				</td>
+			<p></p>
+				<td>
+					Software applications that affiliate visuals (such as audio) into a person’s real-world setting.<br>
+					These are also known as the apps we use on our smartphones each day.<br>
+					Examples of Augmented Reality apps include the Google Sky Map, SpotCrime, and PokemonGo, to name a few.
+				</td>
+			<p></p>
+			</tr>
+			</table>
+			</p>
+		</div>
+		
+
+	</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<title>Login</title>
+	<style>
+	
+		p
+		{
+			font-weight:bolder;
+			font-style: oblique;
+			font-size:25px;	
+			text-align:center;
+			color:white;
+			text-shadow: 3px 3px black;
+			
+		}
+		
+		.logo
+		{
+			border:orange dashed thick;
+			border-radius:50px;
+			width:120px;
+			margin-left:3%;
+		}
+		
+		.Menu
+		{			
+			text-decoration:none;
+		}
+		.menu
+		{
+			text-decoration:none;
+			font-size:30px;
+			border:dashed orange thick;
+			border-radius:100px;
+			margin-left:16%;
+			margin-right:16%;
+			padding-top:15px;
+			padding-bottom:15px;
+			margin-top:-80px;
+						
+		}
+	
+		body
+		{				
+			background-size: 100% 100%;
+			background-image:url(tablebackground.gif);
+			background-attachment: fixed;
+			background-color:lightgrey;
+			background-repeat:no-repeat;
+			background-position: center;
+		}
+		
+		div
+		{
+			
+			border-radius:50px;
+			border:dashed orange thick;
+			margin-left:30%;
+			margin-right:30%;
+			margin-top:3%;
+			padding-top:2%;
+			padding-bottom:2%;
+						
+		}
+					
+		a
+		{
+			color:yellow;
+		}
+		a:hover
+		{
+			color:orange;
+		}
+						
+		.line
+		{
+			color:orange
+		}
+		
+		label
+		{
+			font-weight:bolder;
+			font-style: oblique;
+			font-size:25px;	
+			text-align:center;
+			color:yellow;
+			text-shadow: 3px 3px black;
+		}
+					
+					
+		input
+		{
+			width:50px;
+			padding:10px;
+			margin:10px;
+			border:solid orange;
+			border-radius: 25px;
+		}
+		
+		
+	</style>
+
+
+
+
+	</head>
+
+	<body>
+	
+		<header>
+			<a href = "Home.html"><img class = "logo"  src = "logo.gif"></a>
+			<p class = "menu" style = "color:orange;"><a class = "Menu"  href = "#">Augmented Reality</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">Virtual Reality</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">Experiences</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">News</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu" href = "Signup.html">Sign Up</a>
+		</header>
+		<div>
+			<center>
+			<form method="post">
+
+				 <label>Email: </label><input type="email" placeholder="name@example.com">
+				 <br><br>
+
+				 <label>Password: </label><input type="password" name="namePassword">
+				 <br><br>
+
+				 <input type="submit" value="login">
+				 <br><br>
+
+				  <p><a href="Forgot Password.html">Forgot password?</a><br></p>
+				  <p>Dont have an account?<a href="Signup.html"> Sign up now!</a></p>
+			  </form>
+			</center>
+		</div>
+	</body>
+</html>

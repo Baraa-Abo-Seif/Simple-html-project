@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title> Understanding AR</title>
+		<meta charset = "utf-8">
+		<style>
+				
+				.logo
+				{
+					border:orange dashed thick;
+					border-radius:50px;
+					width:120px;
+					margin-left:30px;
+				}
+				
+				p
+				{
+					font-weight:bolder;
+					font-style: oblique;
+					font-size:25px;	
+					text-align:center;
+					color:white;
+					text-shadow: 3px 3px black;
+				}
+				
+				strong
+				{
+					color:yellow;
+					font-weight:bold;
+					text-decoration:underline;
+				}	
+				
+				body
+				{
+					background-size: 100% 100%;
+					background-image:url(tablebackground.gif);
+					background-attachment: fixed;
+					background-color:lightgrey;
+					background-repeat:no-repeat;
+					background-position: center;
+				}
+				
+				
+				h1,h2,h3
+				{
+					color:yellow;
+					text-align:center;
+					text-decoration:underline;
+				}
+				
+				
+				.images
+				{
+					text-align:center;
+					border:solid orange;
+				}
+				
+				li
+				{
+					font-size: 20px;
+					color:white;
+					text-shadow: 2px 2px black;
+					text-align:none;
+				}
+				
+				.VRvsAR
+				{
+					background-image:url(hellovr.gif);
+					margin-left:450px;
+					height:250px;
+					width:600px;
+					background-size:600px;
+					border:solid orange;
+					background-position:center;
+					background-repeat:no-repeat;	
+				}
+					
+				a
+				{
+					color:yellow;
+				}
+				a:hover
+				{
+					color:orange;
+				}
+				
+				.digitalworlds
+				{
+					width:900px;
+					height:900px;
+					border:solid yellow thick;
+					margin-left:280px;
+				}
+				
+				.imgcaption
+				{
+					border:yellow dotted;
+					width:430px;
+					text-decoration:none;
+					margin-left:500px;
+				
+				}
+				.backtohome
+				{
+					text-decoration:underline;
+					color:yellow;
+				}
+				.backtohome:hover
+				{
+					color:orange;
+				}
+				
+				.logo
+				{
+					border:orange dashed thick;
+					border-radius:50px;
+					width:200px;
+					margin-left:5%;
+				}	
+				
+				.Menu
+				{
+		
+					text-decoration:none;
+				}
+				.menu
+				{
+					text-decoration:none;
+					font-size:30px;
+					border:dashed orange thick;
+					border-radius:100px;
+					margin-left:10%;
+					margin-right:16%;
+					padding-top:15px;
+					padding-bottom:15px;
+					margin-top:-80px;
+					
+				}
+		
+				.logo
+				{
+					border:orange dashed thick;
+					border-radius:50px;
+					width:120px;
+					margin-left:3%;
+				}
+					
+			</style>
+		
+		</head>
+		<body>
+		
+		
+			<header>
+				<a href = "Home.html"><img class = "logo"  src = "logo.gif"></a>
+				<p class = "menu" style = "color:orange;"><a class = "Menu"  href = "#">Augmented Reality</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">Virtual Reality</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">Experiences</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu"  href = "#">News</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu" href = "#">Sign Up</a>&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;<a class = "Menu" href = "#">Login</a></p>
+			</header>
+		
+		
+		<h1>Augmented Reality</h1>
+		<h3>What Is Augmented Reality?</h3>
+		<p>Augmented reality (AR) is an enhanced version of the real physical world that is achieved through the use of digital visual elements, sound, or other sensory stimuli delivered via technology. It is a growing trend among companies involved in mobile computing and business applications in particular.</p>
+		<p>Amid the rise of data collection and analysis, one of augmented reality’s primary goals is to highlight specific features of the physical world, increase understanding of those features, and derive smart and accessible insight that can be applied to real-world applications. Such big data can help inform companies' decision-making and gain insight into consumer spending habits, among others.</p>
+		<ul>
+		<li>Augmented reality (AR) involves overlaying visual, auditory, or other sensory information onto the world in order to enhance one's experience.</li>
+		<li>Retailers and other companies can use augmented reality to promote products or services, launch novel marketing campaigns, and collect unique user data.</li>
+		<li>Unlike virtual reality, which creates its own cyber environment, augmented reality adds to the existing world as it is.</li>
+		</ul>
+		<h3>Understanding Augmented Reality</h3>
+		<p>Augmented reality continues to develop and become more pervasive among a wide range of applications. Since its conception, marketers and technology firms have had to battle the perception that augmented reality is little more than a marketing tool. However, there is evidence that consumers are beginning to derive tangible benefits from this functionality and expect it as part of their purchasing process</p>
+		<p>For example, some early adopters in the retail sector have developed technologies that are designed to enhance the consumer shopping experience. By incorporating augmented reality into catalog apps, stores let consumers visualize how different products would look like in different environments. For furniture, shoppers point the camera at the appropriate room and the product appears in the foreground.</p>
+		<p>Elsewhere, augmented reality’s benefits could extend to the healthcare sector, where it could play a much bigger role. One way would be through apps that enable users to see highly detailed, 3D images of different body systems when they hover their mobile device over a target image. For example, augmented reality could be a powerful learning tool for medical professionals throughout their training.</p>
+		<p>In contrast, virtual reality immerses users, allowing them to "inhabit" an entirely different environment altogether, notably a virtual one created and rendered by computers. Users may be immersed in an animated scene or an actual location that has been photographed and embedded in a virtual reality app. Through a virtual reality viewer, users can look up, down, or any which way, as if they were actually there.</p>
+
+	</body>
+</html>
